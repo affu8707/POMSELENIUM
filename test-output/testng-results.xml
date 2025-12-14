@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-15T02:27:06 IST" name="Suite" finished-at="2025-12-15T02:27:59 IST" duration-ms="52690">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidations.LoginValidations()[pri:0, instance:afnanacademy.tests.ErrorValidations@2a7ed1f]" name="LoginValidations" class="afnanacademy.tests.ErrorValidations"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="StandAlone.submitOrder(java.util.HashMap)[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" name="submitOrder" class="afnanacademy.tests.StandAlone"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2025-12-15T02:27:06 IST" name="Error Validations Test" finished-at="2025-12-15T02:27:32 IST" duration-ms="26058">
+      <class name="afnanacademy.tests.ErrorValidations">
+        <test-method is-config="true" signature="landingApplication()[pri:0, instance:afnanacademy.tests.ErrorValidations@2a7ed1f]" started-at="2025-12-15T02:27:06 IST" name="landingApplication" finished-at="2025-12-15T02:27:15 IST" duration-ms="8226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- landingApplication -->
+        <test-method signature="LoginValidations()[pri:0, instance:afnanacademy.tests.ErrorValidations@2a7ed1f]" started-at="2025-12-15T02:27:15 IST" name="LoginValidations" finished-at="2025-12-15T02:27:19 IST" duration-ms="4218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginValidations -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:afnanacademy.tests.ErrorValidations@2a7ed1f]" started-at="2025-12-15T02:27:19 IST" name="tearDown" finished-at="2025-12-15T02:27:20 IST" duration-ms="1198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="landingApplication()[pri:0, instance:afnanacademy.tests.ErrorValidations@2a7ed1f]" started-at="2025-12-15T02:27:20 IST" name="landingApplication" finished-at="2025-12-15T02:27:25 IST" duration-ms="5373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- landingApplication -->
+        <test-method signature="productErrorValidation()[pri:0, instance:afnanacademy.tests.ErrorValidations@2a7ed1f]" started-at="2025-12-15T02:27:25 IST" name="productErrorValidation" finished-at="2025-12-15T02:27:29 IST" duration-ms="3564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:afnanacademy.tests.ErrorValidations@2a7ed1f]" started-at="2025-12-15T02:27:29 IST" name="tearDown" finished-at="2025-12-15T02:27:32 IST" duration-ms="3341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- afnanacademy.tests.ErrorValidations -->
+    </test> <!-- Error Validations Test -->
+    <test started-at="2025-12-15T02:27:06 IST" name="Submit Order Test" finished-at="2025-12-15T02:27:59 IST" duration-ms="52690">
+      <class name="afnanacademy.tests.StandAlone">
+        <test-method is-config="true" signature="landingApplication()[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:07 IST" name="landingApplication" finished-at="2025-12-15T02:27:17 IST" duration-ms="10276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- landingApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:17 IST" name="submitOrder" data-provider="getData" finished-at="2025-12-15T02:27:27 IST" duration-ms="9600" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Afnan@123, product=ZARA COAT 3, email=affu@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:27 IST" name="tearDown" finished-at="2025-12-15T02:27:28 IST" duration-ms="1258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="landingApplication()[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:28 IST" name="landingApplication" finished-at="2025-12-15T02:27:33 IST" duration-ms="4497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- landingApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:33 IST" name="submitOrder" data-provider="getData" finished-at="2025-12-15T02:27:51 IST" duration-ms="18150" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Affu@123, product=ADIDAS ORIGINAL, email=abid123@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:51 IST" name="tearDown" finished-at="2025-12-15T02:27:51 IST" duration-ms="379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="landingApplication()[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:51 IST" name="landingApplication" finished-at="2025-12-15T02:27:57 IST" duration-ms="5707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- landingApplication -->
+        <test-method signature="orderHistoryTest()[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:57 IST" name="orderHistoryTest" finished-at="2025-12-15T02:27:59 IST" depends-on-methods="afnanacademy.tests.StandAlone.submitOrder" duration-ms="1757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:afnanacademy.tests.StandAlone@6bb4dd34]" started-at="2025-12-15T02:27:59 IST" name="tearDown" finished-at="2025-12-15T02:27:59 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- afnanacademy.tests.StandAlone -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
