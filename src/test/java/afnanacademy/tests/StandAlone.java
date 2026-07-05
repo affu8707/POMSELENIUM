@@ -96,7 +96,7 @@ public class StandAlone extends BaseTest {
 		//return new Object[][] { { "affu@gmail.com", "", "ZARA COAT 3" },
 				//{ "abid123@gmail.com", "Affu@123", "ADIDAS ORIGINAL" } };
 		//Now the data is coming from JSON
-		List<HashMap<String,String>> data = getJsonDataToMap("C:\\Users\\HP\\eclipse-workspace\\Ecommerce_tutorial_Revision\\src\\test\\java\\afnanacademy\\data\\PurchaseOrder.json");
+		List<HashMap<String,String>> data = getJsonDataToMap(System.getProperty("user.dir") + "\\src\\test\\java\\afnanacademy\\data\\PurchaseOrder.json");
 		return new Object[][] {{data.get(0)},{data.get(1)}};
 
 	}

@@ -16,7 +16,7 @@ public class DataReader {
 	public List<HashMap<String, String>> getJsonDataToMap() throws IOException
 	{
 		//read json to string
-	String jsonContent = 	FileUtils.readFileToString(new File("C:\\Users\\HP\\eclipse-workspace\\Ecommerce_tutorial_Revision\\src\\test\\java\\afnanacademy\\data\\PurchaseOrder.json"),StandardCharsets.UTF_8);
+	String jsonContent = 	FileUtils.readFileToString(new File(System.getProperty("user.dir") + "\\src\\test\\java\\afnanacademy\\data\\PurchaseOrder.json"),StandardCharsets.UTF_8);
 	
 	//String to HashMap Jackson Databind
 	
